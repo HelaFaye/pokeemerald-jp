@@ -73,5 +73,6 @@ This fork is the Japanese Pokémon Emerald disassembly, with Japanese ROM-specif
 - Keep US/JP differences explicit in notes and tests. Upstream fixes that are region-independent should be contributed to the appropriate pret project; region-specific changes should retain their source evidence.
 
 ## Upstream/dependency scope
+Verified GitHub fork metadata: parent/source repository is `pret/pokeemerald-jp`.
 
 Review the actual Japanese ROM disassembly source lineage and region-specific data. Compare Japanese upstream revisions only; never apply US offsets or labels by assumption.
